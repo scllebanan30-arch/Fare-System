@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: Steewen Colin L. Lebanan
+# Authors: Stephen G. Villanueva & Steewen Colin L. Lebanan
 # Section: 9-Cesium
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
