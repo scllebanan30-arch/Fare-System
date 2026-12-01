@@ -17,7 +17,7 @@ class Vehicle(ABC):
         return self.__capacity
 
     def set_capacity(self, capacity):
-        if isinstance(capacity, int) and capacity > 0:
+        if type(capacity) == int and capacity > 0:
             self.__capacity = capacity
         else:
             print("Invalid capacity.")
